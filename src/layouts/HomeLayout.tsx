@@ -1,14 +1,12 @@
 import { Outlet } from "react-router";
 import Navbar from "../components/Personal/Navbar";
 
-type Props = {};
 
-const HomeLayout = ({}: Props) => {
+const HomeLayout = () => {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="w-full flex flex-col ">
       <Navbar />
-
-      <main className="flex-grow p-6">
+      <main className="p-4 w-full ">
         <Outlet />
       </main>
     </div>

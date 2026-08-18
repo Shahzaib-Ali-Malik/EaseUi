@@ -7,6 +7,10 @@ import CardPage from "@/pages/components/CardPage";
 import ModalPage from "@/pages/components/ModalPage";
 import InputPage from "@/pages/components/InputPage";
 import NavbarPage from "@/pages/components/NavbarPage";
+import ToolTipPage from "@/pages/components/ToolTipPage";
+import CarouselPage from "@/pages/components/CarouselPage";
+import AboutPage from "@/pages/AboutPage";
+import TemplatePage from "@/pages/TemplatePage";
 
 type Props = {};
 
@@ -19,6 +23,14 @@ const AppRouter = ({}: Props) => {
         {
           index: true,
           element: <HomePage />,
+        },
+        {
+          path: "about",
+          element: <AboutPage />,
+        },
+        {
+          path: "template",
+          element: <TemplatePage />,
         },
         {
           path: "components",
@@ -43,6 +55,14 @@ const AppRouter = ({}: Props) => {
             {
               path: "navbar",
               element: <NavbarPage />,
+            },
+            {
+              path: "tooltip",
+              element: <ToolTipPage />,
+            },
+            {
+              path: "carousal",
+              element: <CarouselPage />,
             },
           ],
         },

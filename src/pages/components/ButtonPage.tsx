@@ -94,7 +94,9 @@ import { Button } from "@/components/Button/Button"
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-2xl font-semibold">API Reference</h2>
+        <h2 className="text-2xl font-semibold"
+          style={{ color: "var(--text-color)" }}
+        >API Reference</h2>
         <PropsTable data={propsData} />
       </section>
     </div>
